@@ -38,4 +38,8 @@ def get_customers(limit: int = 10):
         raise HTTPException(status_code=400, detail=str(exc))
 
     except Exception as exc:
-        raise HTTPException(status_code=500, detail=str(exc))
+        print("ERROR:", repr(exc))
+        raise HTTPException(
+        status_code=500,
+        detail=str(exc),
+    )
