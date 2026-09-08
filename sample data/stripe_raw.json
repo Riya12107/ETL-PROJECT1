@@ -1,0 +1,229 @@
+{
+  "customers": [
+    {
+      "id": "cus_STR_10001",
+      "object": "customer",
+      "created": 1727348129,
+      "email": "  ALICE.JOHNSON@Example.COM ",
+      "name": " Alice Johnson ",
+      "phone": "+1 (415) 555-0101",
+      "currency": "usd",
+      "balance": 0,
+      "delinquent": false,
+      "address": {
+        "line1": "742 Market St",
+        "line2": " Suite 12 ",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal_code": "94107",
+        "country": "US"
+      },
+      "metadata": {
+        "customer_type": "enterprise",
+        "sales_region": "west",
+        "company": "Northwind Technologies",
+        "legacy_id": "LEG-10001"
+      },
+      "invoice_settings": {
+        "default_payment_method": "pm_10001"
+      }
+    },
+    {
+      "id": "cus_STR_10002",
+      "object": "customer",
+      "created": 1728120041,
+      "email": "bob.smith@example.com ",
+      "name": "Bob  Smith",
+      "phone": null,
+      "currency": "EUR",
+      "balance": -1250,
+      "delinquent": true,
+      "address": null,
+      "metadata": {
+        "customer_type": "SMB",
+        "sales_region": "EU",
+        "company": null
+      },
+      "invoice_settings": {
+        "default_payment_method": null
+      }
+    },
+    {
+      "id": "cus_STR_10003",
+      "object": "customer",
+      "created": 1728204420,
+      "email": " CAROL.WHITE@EXAMPLE.COM",
+      "name": "Carol White ",
+      "phone": "+44 20 7946 0958",
+      "currency": "gbp",
+      "balance": 0,
+      "delinquent": false,
+      "address": {
+        "line1": "18 King Street",
+        "line2": null,
+        "city": "London",
+        "state": null,
+        "postal_code": "SW1A 1AA",
+        "country": "GB"
+      },
+      "metadata": {
+        "customer_type": "mid_market",
+        "sales_region": "EMEA",
+        "company": "London Analytics Ltd"
+      },
+      "invoice_settings": {
+        "default_payment_method": "pm_10003"
+      }
+    },
+    {
+      "id": "cus_STR_10004",
+      "object": "customer",
+      "created": 1728301022,
+      "email": " david.kumar @ example.com ",
+      "name": "  David Kumar",
+      "phone": "+91-98765-43210",
+      "currency": "inr",
+      "balance": 0,
+      "delinquent": false,
+      "address": {
+        "line1": "12 MG Road",
+        "line2": "Near Metro Station",
+        "city": "Bengaluru",
+        "state": "KA",
+        "postal_code": "560001",
+        "country": "IN"
+      },
+      "metadata": {
+        "customer_type": "enterprise",
+        "sales_region": "APAC",
+        "company": "Bharat Digital Systems"
+      },
+      "invoice_settings": {
+        "default_payment_method": "pm_10004"
+      }
+    },
+    {
+      "id": "cus_STR_10005",
+      "object": "customer",
+      "created": 1728459033,
+      "email": null,
+      "name": null,
+      "phone": "  +1 212 555 0110 ",
+      "currency": "USD",
+      "balance": 500,
+      "delinquent": false,
+      "address": {
+        "line1": "55 Broadway",
+        "line2": "",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10006",
+        "country": "US"
+      },
+      "metadata": {
+        "customer_type": "startup",
+        "sales_region": "east",
+        "company": "Unknown Startup"
+      },
+      "invoice_settings": {
+        "default_payment_method": null
+      }
+    }
+  ],
+  "charges": [
+    {
+      "id": "ch_STR_20001",
+      "customer": "cus_STR_10001",
+      "created": 1729001000,
+      "amount": 125000,
+      "currency": "usd",
+      "status": "succeeded",
+      "paid": true,
+      "refunded": false,
+      "description": " Annual Enterprise Subscription ",
+      "metadata": {
+        "invoice_ref": "INV-70001"
+      }
+    },
+    {
+      "id": "ch_STR_20002",
+      "customer": "cus_STR_10001",
+      "created": 1729087400,
+      "amount": 4999,
+      "currency": "USD",
+      "status": "succeeded",
+      "paid": true,
+      "refunded": false,
+      "description": "Monthly Add-on",
+      "metadata": {}
+    },
+    {
+      "id": "ch_STR_20003",
+      "customer": "cus_STR_10002",
+      "created": 1729173800,
+      "amount": 8900,
+      "currency": "eur",
+      "status": "failed",
+      "paid": false,
+      "refunded": false,
+      "description": " Renewal ",
+      "metadata": {
+        "failure_code": "card_declined"
+      }
+    },
+    {
+      "id": "ch_STR_20004",
+      "customer": "cus_STR_10003",
+      "created": 1729260200,
+      "amount": 75000,
+      "currency": "gbp",
+      "status": "succeeded",
+      "paid": true,
+      "refunded": true,
+      "description": "Plan Upgrade",
+      "metadata": {
+        "refund_reason": "customer_request"
+      }
+    },
+    {
+      "id": "ch_STR_20005",
+      "customer": "cus_STR_10004",
+      "created": 1729346600,
+      "amount": 159900,
+      "currency": "INR",
+      "status": "succeeded",
+      "paid": true,
+      "refunded": false,
+      "description": null,
+      "metadata": {
+        "order_id": "ORD-9912"
+      }
+    },
+    {
+      "id": "ch_STR_20006",
+      "customer": "cus_STR_10005",
+      "created": 1729433000,
+      "amount": 0,
+      "currency": "usd",
+      "status": "succeeded",
+      "paid": true,
+      "refunded": false,
+      "description": "Trial Conversion",
+      "metadata": {}
+    },
+    {
+      "id": "ch_STR_20007",
+      "customer": "cus_STR_10005",
+      "created": 1729519400,
+      "amount": 23000,
+      "currency": "EUR",
+      "status": "pending",
+      "paid": false,
+      "refunded": false,
+      "description": "Pending Invoice",
+      "metadata": {
+        "invoice_ref": "INV-7019"
+      }
+    }
+  ]
+}

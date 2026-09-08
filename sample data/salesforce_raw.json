@@ -1,0 +1,145 @@
+{
+  "contacts": [
+    {
+      "Id": "003SF10001",
+      "FirstName": " John ",
+      "LastName": "Carter ",
+      "Email": " JOHN.CARTER@Example.COM ",
+      "Phone": "+1 646-555-0102",
+      "MailingAddress": {
+        "street": "500 5th Avenue",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10110",
+        "country": "US"
+      },
+      "Account": {
+        "Id": "001ACC001",
+        "Name": "Northwind Labs"
+      },
+      "CreatedDate": "2024-09-10T11:15:30.000+0000",
+      "Status__c": "Active"
+    },
+    {
+      "Id": "003SF10002",
+      "FirstName": "  Priya ",
+      "LastName": "Sharma",
+      "Email": "priya.sharma@example.com",
+      "Phone": null,
+      "MailingAddress": {
+        "street": "42 MG Road",
+        "city": "Hyderabad",
+        "state": "TS",
+        "postalCode": "500001",
+        "country": "IN"
+      },
+      "Account": {
+        "Id": "001ACC002",
+        "Name": "Vertex Systems"
+      },
+      "CreatedDate": "2024-10-01T08:22:11.000+0000",
+      "Status__c": "ACTIVE"
+    },
+    {
+      "Id": "003SF10003",
+      "FirstName": null,
+      "LastName": "Wilson",
+      "Email": " WILSON@example.com ",
+      "Phone": " +44 7700 900123 ",
+      "MailingAddress": null,
+      "Account": null,
+      "CreatedDate": "2024-10-12T14:02:00.000+0000",
+      "Status__c": "Inactive"
+    },
+    {
+      "Id": "003SF10004",
+      "FirstName": "Meera",
+      "LastName": " Iyer",
+      "Email": null,
+      "Phone": "+91 99887 66554",
+      "MailingAddress": {
+        "street": "8 Residency Road",
+        "city": "Bengaluru",
+        "state": "KA",
+        "postalCode": "560025",
+        "country": "IN"
+      },
+      "Account": {
+        "Id": "001ACC004",
+        "Name": "Orion Analytics"
+      },
+      "CreatedDate": "2024-11-05T09:45:19.000+0000",
+      "Status__c": "Prospect"
+    },
+    {
+      "Id": "003SF10005",
+      "FirstName": "Daniel",
+      "LastName": "Lopez",
+      "Email": "daniel.lopez @ example.com",
+      "Phone": "",
+      "MailingAddress": {
+        "street": "77 Market Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "postalCode": "94105",
+        "country": "US"
+      },
+      "Account": {
+        "Id": "001ACC005",
+        "Name": "BluePeak Solutions"
+      },
+      "CreatedDate": "2024-11-20T17:30:00.000+0000",
+      "Status__c": "ACTIVE"
+    }
+  ],
+  "opportunities": [
+    {
+      "Id": "006OP10001",
+      "Name": "Northwind Expansion",
+      "AccountId": "001ACC001",
+      "ContactId": "003SF10001",
+      "Amount": 250000.50,
+      "CurrencyIsoCode": "USD",
+      "StageName": "Closed Won",
+      "Probability": 100,
+      "CloseDate": "2025-01-15",
+      "CreatedDate": "2024-09-15T10:00:00.000+0000"
+    },
+    {
+      "Id": "006OP10002",
+      "Name": "Vertex Renewal",
+      "AccountId": "001ACC002",
+      "ContactId": "003SF10002",
+      "Amount": 87500,
+      "CurrencyIsoCode": "EUR",
+      "StageName": "Negotiation",
+      "Probability": 70,
+      "CloseDate": "2025-02-28",
+      "CreatedDate": "2024-10-05T10:30:00.000+0000"
+    },
+    {
+      "Id": "006OP10003",
+      "Name": "Unassigned Opportunity",
+      "AccountId": null,
+      "ContactId": null,
+      "Amount": null,
+      "CurrencyIsoCode": "GBP",
+      "StageName": "Prospecting",
+      "Probability": 10,
+      "CloseDate": null,
+      "CreatedDate": "2024-10-18T12:00:00.000+0000"
+    },
+    {
+      "Id": "006OP10004",
+      "Name": "Orion Upgrade",
+      "AccountId": "001ACC004",
+      "ContactId": "003SF10004",
+      "Amount": 149999.99,
+      "CurrencyIsoCode": "INR",
+      "StageName": "Closed Lost",
+      "Probability": 0,
+      "CloseDate": "2025-03-10",
+      "CreatedDate": "2024-11-07T15:20:00.000+0000"
+    }
+  ]
+}
